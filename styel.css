@@ -1,0 +1,29 @@
+p {
+  font-size: larger; /* Console warning: Invalid property value */
+}
+/*larger was spelt wrong */
+h1 {
+  font-size: 23xp;
+  color: purple;
+}
+
+.div .contianer {
+  color: red;
+  width: 500px;
+  height: 500px;
+  background-color: #f0f0f0;
+}
+/* .div was needed to select the conltainer, color was spelt wrong and the proper background
+color is #f0f0f0;*/
+
+#output {
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #000;
+  background-color: #f0f0f0;
+}
+/* padding was misspelt*/
